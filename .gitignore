@@ -1,0 +1,5 @@
+# Local preview scaffolding (session-specific paths, not needed for hosting)
+.claude/
+
+# OS junk
+.DS_Store
